@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day card</title>
+    <link href="https://fonts.googleapis.com/css2?family=Annie+Use+Your+Telescope&family=Petemoss&family=Roboto:ital,wght@0,100..900;1,100..900&family=Shantell+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- YOUTUBE MUSIQA (yashirin) -->
+    <iframe id="youtube-player" 
+            width="0" 
+            height="0" 
+            src="https://www.youtube.com/embed/tY5OCDLvvhw?enablejsapi=1&controls=0&rel=0&autoplay=09"
+            frameborder="0"
+            allow="autoplay; encrypted-media" 
+            allowfullscreen
+            style="display: none;">
+    </iframe>
+
+    <!-- Agar musiqa bloklansa, bu tugma ko'rinadi -->
+    <button id="play-music-btn" style="
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        padding: 12px 24px;
+        background: linear-gradient(135deg, #FF6B9D 0%, #C06C84 100%);
+        color: white;
+        border: none;
+        border-radius: 25px;
+        font-family: 'Shantell Sans', serif;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+        z-index: 1000;
+        display: none;
+        transition: all 0.3s ease;
+    " onmouseover="this.style.transform='scale(1.05)'" 
+       onmouseout="this.style.transform='scale(1)'">
+        🎵 Play Music
+    </button>
+
+    <div class="envelope">
+        <div class="envelope-lid"></div>
+        <div class="envelope-lid envelope-lid-secondary"></div>
+        <div class="card-wrapper">
+            <div class="card">
+                <!-- KARTA QOPQOG'I -->
+                <div class="card-cover">
+                    <div class="card-side card-side-primary">
+                        <h1 class="card-title">
+                            <span class="card-title-secondary">Happy</span>
+                            <span class="card-title-main">Valentine <span class="card-title-apostrophe">❤️</span>s</span>
+                            <span class="card-title-secondary">Day</span>
+                        </h1>
+                    </div>
+                    <div class="card-side card-side-secondary"></div>
+                </div>
+
+                <!-- KARTA ICHKI QISMI -->
+                <div class="card-body">
+                    <div class="card-inner">
+                        <!-- OLD TOMON - XABAR -->
+                        <div class="card-inner-front">
+                            <p>Janim Gulsevar, bayramiñ qutlı bolsın! Muhabbatımızg'a ko'z tiymesin, baxtımız ha'mme waqıt jarıq bolsin. Tanısqanımızg'a 4 jıldan artıq waqıt boldı, sonsha waqıt men menen birge bolg'anıña raxmet. Bunnan keyin de o'mir boyı birge bolıw nasip etsin. Janim, seni bar juregim menen qattı jaqsı ko'remen ❤️😘</p>
+                            <p class="signature">Eldor.</p>
+                            <button class="show-photo-btn" id="showPhotoBtn">See Our Memory ❤️</button>
+                        </div>
+
+                        <!-- ORQA TOMON - RASM -->
+                        <div class="card-inner-back">
+                            <div class="photo-frame">
+                                <img src="our-photo.jpg" alt="Our Photo" class="couple-photo">
+                            </div>
+                            <p class="photo-caption">Forever Together ❤️</p>
+                            <button class="back-to-msg-btn" id="backToMsgBtn">← Back to Message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="heart-seal"></div>
+    </div>
+
+    <!-- YouTube IFrame API -->
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="script1.js"></script>
+</body>
+</html>
